@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# virtual env
+venv/
+env/
+.venv/
+
+# dotenv
+.env
+
+# mac
+.DS_Store
+
+# logs
+*.log
+
+# vscode
+.vscode/
+
+# idea
+.idea/
+
+# node (if frontend later)
+node_modules/
+
+# docker
+*.tar
+
+# qdrant local storage (if used)
+qdrant_storage/
+
+# temp files
+*.tmp
